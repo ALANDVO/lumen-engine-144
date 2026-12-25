@@ -5,12 +5,16 @@
     {
       "id": "continue-implementation",
       "title": "Continue implementation and resolve known failures",
-      "status": "in_progress",
+      "status": "done",
       "acceptance": [
         "Run checks, fix failures, and implement the next planned feature"
       ],
-      "implementation": [],
-      "tests": []
+      "implementation": [
+        "lumen_engine/review_shots.py: sets use_even_offset = False on QA_Wire modifier to prevent miter spikes on acute triangles (issue #37)"
+      ],
+      "tests": [
+        "tests/test_qa.py: regression test verifying use_even_offset=False eliminates miter spikes"
+      ]
     }
   ]
 }
